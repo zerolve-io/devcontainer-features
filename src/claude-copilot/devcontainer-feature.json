@@ -1,0 +1,23 @@
+{
+  "id": "claude-copilot",
+  "version": "1.0.0",
+  "name": "Claude Code with GitHub Copilot",
+  "description": "Adds Claude Code CLI with GitHub Copilot integration",
+  "documentationURL": "https://github.com/zerolve-io/devcontainer-features/tree/main/src/claude-copilot",
+  "options": {
+    "model": {
+      "type": "string",
+      "default": "claude-sonnet-4.5",
+      "description": "Primary Claude model to use"
+    },
+    "haikuModel": {
+      "type": "string",
+      "default": "gpt-5-mini",
+      "description": "Fast model for quick tasks"
+    }
+  },
+  "installsAfter": [
+    "ghcr.io/devcontainers/features/common-utils",
+    "ghcr.io/devcontainers/features/node"
+  ]
+}
